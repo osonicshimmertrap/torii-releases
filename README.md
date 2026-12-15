@@ -196,9 +196,11 @@ password to update its helper.
 - Two OpenVPN servers that give out the same client network can't both
   use it. The second connection loses that network when the first
   disconnects, until it reconnects.
-- A GlobalProtect gateway decides how long a session lasts. Torii shows
-  the limit and tells you when a session ends; it does not sign in again
-  by itself.
+- A GlobalProtect gateway decides how long a session lasts, and some end
+  the session when the tunnel is renewed at that limit. With **Keep the
+  current tunnel** in Settings, Torii keeps the tunnel it has and the
+  popover shows **Sticky**. On one gateway a session kept its tunnel for
+  over 10 hours. Torii does not sign in again by itself.
 - IPv4 only.
 - Tested on one Mac, against one GlobalProtect gateway and one OpenVPN
   server.
