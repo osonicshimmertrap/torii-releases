@@ -6,6 +6,14 @@
         <language>en</language>
         <!-- releases, newest first -->
         <item>
+            <title>Torii 0.33.0</title>
+            <pubDate>Tue, 15 Dec 2026 13:06:51 +0000</pubDate>
+            <sparkle:version>0.33.0</sparkle:version>
+            <sparkle:shortVersionString>0.33.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/osonicshimmertrap/torii-releases/releases/download/v0.33.0/Torii-0.33.0.zip" sparkle:edSignature="trvZWe8P595yJCoSkv8CjqXdONpw1haFpNxWpiVRtKxe7f+89XUzQ9/bDJxsK+VvUKo314/yxEmm674wp2ppBQ==" length="8486097" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Torii 0.32.3</title>
             <pubDate>Mon, 14 Dec 2026 12:25:26 +0000</pubDate>
             <sparkle:version>0.32.3</sparkle:version>
